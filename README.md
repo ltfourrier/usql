@@ -14,6 +14,20 @@
 
 <br/>
 
+# About this fork
+
+This is my own personal fork of `xo/usql`, which adds `cloudsql` as a
+supported transport method (for `pgx` only, at the moment).
+
+This is a tool that I use, but I am not giving any guarantees of it working
+correctly in your case. The added code is a bit messy and has not been tested
+outside of my own usage.
+
+I might clean up this mess one day and attempt to contribute it back to
+upstream, but for now it fits my needs.
+
+# USQL
+
 `usql` is a universal command-line interface for PostgreSQL, MySQL, Oracle
 Database, SQLite3, Microsoft SQL Server, [and many other databases][databases]
 including NoSQL and non-relational databases!
